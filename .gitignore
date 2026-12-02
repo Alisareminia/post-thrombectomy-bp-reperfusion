@@ -1,0 +1,9 @@
+local_only/
+results/
+manuscript/
+*.csv
+*.xlsx
+*.json
+!*.ipynb
+.ipynb_checkpoints/
+.DS_Store
